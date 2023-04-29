@@ -11,7 +11,7 @@ To use this application, you will need the following:
 - Java Development Kit (JDK) version 11 or higher
 - Gradle build tool version 7.0 or higher
 Installation
-- Clone this repository: git clone https://github.com/username/shopping-list-app.git
+- Clone this repository: git clone https://github.com/Pav20097569/shoppingApplication20097569.git
 - Open the project in your preferred Kotlin IDE (such as IntelliJ IDEA or Android Studio)
 - Build the project using the Gradle build tool
 - Run the application by executing the main function in the Main.kt file
